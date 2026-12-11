@@ -26,4 +26,11 @@ public final class Inputs {
     public static List<String> lines(int day, String file) {
         return read(day, file).lines().toList();
     }
+
+    public static Character[] chars(int day, String file) {
+        return read(day, file)
+                .chars()
+                .mapToObj(c -> (char) c)
+                .toArray(Character[]::new);
+    }
 }
